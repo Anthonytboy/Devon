@@ -52,7 +52,7 @@ const intro = () => {
         </ul>
 
 
-        <div className='space-y-6 p-3 rounded-md border-2 border-yellow-300  mx-auto bg-[#FEFCE8]'>
+        <div className='hidden space-y-6 p-3 rounded-md border-2 border-yellow-300  mx-auto bg-[#FEFCE8]'>
   <p className="text-left mx-auto text-md font-medium ">
           <span className='font-bold'>Note</span>  Your registration fee must be remitted before proceeding with the enrollment and filling of this form. Also, this payment for registration fee is not an extra cost this registration fee will be deducted from the total cost of purchase of order.
         </p>

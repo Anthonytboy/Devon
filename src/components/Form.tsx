@@ -58,7 +58,7 @@ const Form = () => {
   // ============================================
   // Replace 'YOUR_FORM_ID' with your actual FormSpree ID from formspree.io
   // This is where the form data will be sent to
-  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+  const FORMSPREE_ENDPOINT = 'https://formspree.io/f/xnpnzvdg';
 
   // ============================================
   // DATA OPTIONS - Pre-defined arrays for form fields
@@ -316,6 +316,9 @@ const Form = () => {
       const response = await fetch(FORMSPREE_ENDPOINT, {
         method: 'POST', // POST method sends data to the server
         body: submitData, // The form data we prepared
+        headers: {
+          'Accept': 'application/json'
+        }
       });
 
       // Check if the request was successful (status 200-299)
@@ -386,7 +389,7 @@ const Form = () => {
         </p>
 
         {/* The actual form element */}
-        <form onSubmit={handleSubmit} className="space-y-6 ">
+        <form id="application" onSubmit={handleSubmit} className="space-y-6 ">
           {/* ===== TEXT INPUT FIELDS ===== */}
 
           {/* Company Name Field */}
@@ -708,7 +711,8 @@ const Form = () => {
         <div className="mt-6 p-4 bg-blue-50 rounded-lg border-l-4 border-blue-500">
           <p className="text-sm text-gray-700">
             <span className="font-semibold">Note:</span> All fields marked with
-            * are required. Please ensure you fill out the form completely before submitting.
+            * are required. Please ensure you fill out the form completely
+            before submitting.
           </p>
         </div>
       </div>
